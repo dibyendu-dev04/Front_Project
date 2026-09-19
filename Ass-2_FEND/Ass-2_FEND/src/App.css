@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+}
+
+/* Header */
+
+.header {
+  text-align: center;
+  background: #222;
+  color: white;
+  padding: 30px;
+}
+
+.header h1 {
+  margin-bottom: 10px;
+}
+
+/* Student Section */
+
+.student-section {
+  padding: 50px 8%;
+}
+
+.sort-container {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sort-container button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  font-size: 16px;
+}
+
+.sort-container button:hover {
+  background: #555;
+}
+
+/* Student List */
+
+.student-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+/* Student Card */
+
+.student-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.student-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.student-info h2 {
+  margin-bottom: 15px;
+}
+
+.student-info p {
+  margin: 8px 0;
+}
+
+/* Footer */
+
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+.footer p {
+  margin: 5px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .student-list {
+    grid-template-columns: 1fr;
+  }
+
+  .student-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .student-section {
+    padding: 30px 5%;
+  }
+
+  .student-card {
+    padding: 20px;
+  }
+
+  .student-photo {
+    width: 100px;
+    height: 100px;
+  }
+}
